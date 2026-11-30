@@ -7,8 +7,8 @@ https://elm-gears-challenge.pfp.workers.dev.
 Pull requests from this repository deploy `elm-gears-challenge-pr-<number>`.
 Closing a pull request removes its preview. The production Worker is retained.
 
-The `Alchemy` workflow uses `CONVEX_ACCESS_TOKEN` for deployment state in team
-`nicu`, plus `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` for the Worker.
+The `Alchemy` workflow keeps deployment state in the Cloudflare account's state
+store and uses `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`.
 The app itself has no backend or stored data.
 
 For an existing production Worker, run the workflow on `main` with `adopt=true`
